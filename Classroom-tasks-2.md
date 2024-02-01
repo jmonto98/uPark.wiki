@@ -1,0 +1,1 @@
+If the logged in user is an administrator then the  system SHOULD
