@@ -1,18 +1,18 @@
 Orleis Quiceno Velasquez
 
-¿Qué hiciste la semana pasada? 
-¿Qué vas a hacer esta semana? 
-¿Hay algún obstáculo en el camino?
+What did you do last week? 
+What are you going to do this week? 
+Are there any obstacles in the way?
 
 Daniel Alberto Posada Murillo
 
-¿Qué hiciste la semana pasada? 
-¿Qué vas a hacer esta semana? 
-¿Hay algún obstáculo en el camino?
+What did you do last week? 
+What are you going to do this week? 
+Are there any obstacles in the way?
 
 John Jairo Montoya Moreno
 
-¿Qué hiciste la semana pasada? 
-¿Qué vas a hacer esta semana? 
-¿Hay algún obstáculo en el camino?
+What did you do last week? 
+What are you going to do this week? 
+Are there any obstacles in the way?
 
