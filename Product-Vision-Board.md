@@ -14,16 +14,16 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <o:DocumentProperties>
   <o:Author>Daniel Alberto Posada Murillo</o:Author>
   <o:LastAuthor>Daniel Alberto Posada Murillo</o:LastAuthor>
-  <o:Revision>2</o:Revision>
-  <o:TotalTime>26</o:TotalTime>
+  <o:Revision>3</o:Revision>
+  <o:TotalTime>46</o:TotalTime>
   <o:Created>2024-02-01T15:10:00Z</o:Created>
-  <o:LastSaved>2024-02-01T15:36:00Z</o:LastSaved>
+  <o:LastSaved>2024-02-01T16:19:00Z</o:LastSaved>
   <o:Pages>1</o:Pages>
-  <o:Words>133</o:Words>
-  <o:Characters>734</o:Characters>
+  <o:Words>148</o:Words>
+  <o:Characters>814</o:Characters>
   <o:Lines>6</o:Lines>
   <o:Paragraphs>1</o:Paragraphs>
-  <o:CharactersWithSpaces>866</o:CharactersWithSpaces>
+  <o:CharactersWithSpaces>961</o:CharactersWithSpaces>
   <o:Version>16.00</o:Version>
  </o:DocumentProperties>
  <o:OfficeDocumentSettings>
@@ -60,6 +60,7 @@ href="Product%20Vision%20Board_archivos/colorschememapping.xml">
    <w:DontFlipMirrorIndents/>
    <w:OverrideTableStyleHps/>
   </w:Compatibility>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
   <m:mathPr>
    <m:mathFont m:val="Cambria Math"/>
    <m:brkBin m:val="before"/>
@@ -657,13 +658,6 @@ href="Product%20Vision%20Board_archivos/colorschememapping.xml">
 <!--
  /* Font Definitions */
  @font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;
-	mso-font-charset:2;
-	mso-generic-font-family:auto;
-	mso-font-pitch:variable;
-	mso-font-signature:0 268435456 0 0 -2147483648 0;}
-@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
 	mso-font-charset:0;
@@ -692,7 +686,7 @@ href="Product%20Vision%20Board_archivos/colorschememapping.xml">
 	margin-right:0in;
 	margin-bottom:8.0pt;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Aptos",sans-serif;
@@ -717,7 +711,7 @@ h1
 	margin-right:0in;
 	margin-bottom:4.0pt;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:1;
@@ -748,7 +742,7 @@ h2
 	margin-right:0in;
 	margin-bottom:4.0pt;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:2;
@@ -779,7 +773,7 @@ h3
 	margin-right:0in;
 	margin-bottom:4.0pt;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:3;
@@ -810,7 +804,7 @@ h4
 	margin-right:0in;
 	margin-bottom:2.0pt;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:4;
@@ -842,7 +836,7 @@ h5
 	margin-right:0in;
 	margin-bottom:2.0pt;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:5;
@@ -873,7 +867,7 @@ h6
 	margin-right:0in;
 	margin-bottom:0in;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:6;
@@ -905,7 +899,7 @@ p.MsoHeading7, li.MsoHeading7, div.MsoHeading7
 	margin-right:0in;
 	margin-bottom:0in;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:7;
@@ -932,7 +926,7 @@ p.MsoHeading8, li.MsoHeading8, div.MsoHeading8
 	mso-style-link:"Título 8 Car";
 	mso-style-next:Normal;
 	margin:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:8;
@@ -960,7 +954,7 @@ p.MsoHeading9, li.MsoHeading9, div.MsoHeading9
 	mso-style-link:"Título 9 Car";
 	mso-style-next:Normal;
 	margin:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan lines-together;
 	page-break-after:avoid;
 	mso-outline-level:9;
@@ -981,7 +975,8 @@ p.MsoHeading9, li.MsoHeading9, div.MsoHeading9
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoTitle, li.MsoTitle, div.MsoTitle
-	{mso-style-priority:10;
+	{mso-style-noshow:yes;
+	mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-link:"Título Car";
@@ -1007,7 +1002,8 @@ p.MsoTitle, li.MsoTitle, div.MsoTitle
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoTitleCxSpFirst, li.MsoTitleCxSpFirst, div.MsoTitleCxSpFirst
-	{mso-style-priority:10;
+	{mso-style-noshow:yes;
+	mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-link:"Título Car";
@@ -1031,7 +1027,8 @@ p.MsoTitleCxSpFirst, li.MsoTitleCxSpFirst, div.MsoTitleCxSpFirst
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoTitleCxSpMiddle, li.MsoTitleCxSpMiddle, div.MsoTitleCxSpMiddle
-	{mso-style-priority:10;
+	{mso-style-noshow:yes;
+	mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-link:"Título Car";
@@ -1055,7 +1052,8 @@ p.MsoTitleCxSpMiddle, li.MsoTitleCxSpMiddle, div.MsoTitleCxSpMiddle
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
-	{mso-style-priority:10;
+	{mso-style-noshow:yes;
+	mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-link:"Título Car";
@@ -1082,7 +1080,8 @@ p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
-	{mso-style-priority:11;
+	{mso-style-noshow:yes;
+	mso-style-priority:11;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-link:"Subtítulo Car";
@@ -1091,7 +1090,7 @@ p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
 	margin-right:0in;
 	margin-bottom:8.0pt;
 	margin-left:0in;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan;
 	font-size:14.0pt;
 	font-family:"Aptos",sans-serif;
@@ -1122,7 +1121,8 @@ p
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";}
 p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
-	{mso-style-priority:34;
+	{mso-style-noshow:yes;
+	mso-style-priority:34;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	margin-top:0in;
@@ -1130,7 +1130,7 @@ p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
 	margin-bottom:8.0pt;
 	margin-left:.5in;
 	mso-add-space:auto;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Aptos",sans-serif;
@@ -1146,7 +1146,8 @@ p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
-	{mso-style-priority:34;
+	{mso-style-noshow:yes;
+	mso-style-priority:34;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-type:export-only;
@@ -1155,7 +1156,7 @@ p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphC
 	margin-bottom:0in;
 	margin-left:.5in;
 	mso-add-space:auto;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Aptos",sans-serif;
@@ -1171,7 +1172,8 @@ p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphC
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
-	{mso-style-priority:34;
+	{mso-style-noshow:yes;
+	mso-style-priority:34;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-type:export-only;
@@ -1180,7 +1182,7 @@ p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagrap
 	margin-bottom:0in;
 	margin-left:.5in;
 	mso-add-space:auto;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Aptos",sans-serif;
@@ -1196,7 +1198,8 @@ p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagrap
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
-	{mso-style-priority:34;
+	{mso-style-noshow:yes;
+	mso-style-priority:34;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-type:export-only;
@@ -1205,7 +1208,7 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
 	margin-bottom:8.0pt;
 	margin-left:.5in;
 	mso-add-space:auto;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Aptos",sans-serif;
@@ -1221,7 +1224,8 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 p.MsoQuote, li.MsoQuote, div.MsoQuote
-	{mso-style-priority:29;
+	{mso-style-noshow:yes;
+	mso-style-priority:29;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-link:"Cita Car";
@@ -1231,7 +1235,7 @@ p.MsoQuote, li.MsoQuote, div.MsoQuote
 	margin-bottom:8.0pt;
 	margin-left:0in;
 	text-align:center;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Aptos",sans-serif;
@@ -1251,7 +1255,8 @@ p.MsoQuote, li.MsoQuote, div.MsoQuote
 	mso-fareast-language:EN-US;
 	font-style:italic;}
 p.MsoIntenseQuote, li.MsoIntenseQuote, div.MsoIntenseQuote
-	{mso-style-priority:30;
+	{mso-style-noshow:yes;
+	mso-style-priority:30;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
 	mso-style-link:"Cita destacada Car";
@@ -1261,7 +1266,7 @@ p.MsoIntenseQuote, li.MsoIntenseQuote, div.MsoIntenseQuote
 	margin-bottom:.25in;
 	margin-left:.6in;
 	text-align:center;
-	line-height:107%;
+	line-height:106%;
 	mso-pagination:widow-orphan;
 	border:none;
 	mso-border-top-alt:solid #0F4761 .5pt;
@@ -1358,8 +1363,10 @@ span.Ttulo3Car
 	mso-ansi-font-size:14.0pt;
 	mso-bidi-font-size:14.0pt;
 	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:major-bidi;
 	color:#0F4761;
@@ -1373,8 +1380,10 @@ span.Ttulo4Car
 	mso-style-locked:yes;
 	mso-style-link:"Título 4";
 	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:major-bidi;
 	color:#0F4761;
@@ -1389,8 +1398,10 @@ span.Ttulo5Car
 	mso-style-locked:yes;
 	mso-style-link:"Título 5";
 	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:major-bidi;
 	color:#0F4761;
@@ -1404,14 +1415,29 @@ span.Ttulo6Car
 	mso-style-locked:yes;
 	mso-style-link:"Título 6";
 	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:major-bidi;
 	color:#595959;
 	mso-themecolor:text1;
 	mso-themetint:166;
 	font-style:italic;}
+p.msonormal0, li.msonormal0, div.msonormal0
+	{mso-style-name:msonormal;
+	mso-style-noshow:yes;
+	mso-style-priority:99;
+	mso-style-unhide:no;
+	mso-margin-top-alt:auto;
+	margin-right:0in;
+	mso-margin-bottom-alt:auto;
+	margin-left:0in;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;
+	mso-fareast-font-family:"Times New Roman";}
 span.Ttulo7Car
 	{mso-style-name:"Título 7 Car";
 	mso-style-noshow:yes;
@@ -1420,8 +1446,10 @@ span.Ttulo7Car
 	mso-style-locked:yes;
 	mso-style-link:"Título 7";
 	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:major-bidi;
 	color:#595959;
@@ -1435,8 +1463,10 @@ span.Ttulo8Car
 	mso-style-locked:yes;
 	mso-style-link:"Título 8";
 	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:major-bidi;
 	color:#272727;
@@ -1451,8 +1481,10 @@ span.Ttulo9Car
 	mso-style-locked:yes;
 	mso-style-link:"Título 9";
 	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:major-bidi;
 	color:#272727;
@@ -1486,8 +1518,10 @@ span.SubttuloCar
 	mso-ansi-font-size:14.0pt;
 	mso-bidi-font-size:14.0pt;
 	font-family:"Times New Roman",serif;
+	mso-ascii-font-family:"Times New Roman";
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
+	mso-hansi-font-family:"Times New Roman";
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:major-bidi;
 	color:#595959;
@@ -1520,9 +1554,6 @@ span.SpellE
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
-	font-size:11.0pt;
-	mso-ansi-font-size:11.0pt;
-	mso-bidi-font-size:11.0pt;
 	font-family:"Aptos",sans-serif;
 	mso-ascii-font-family:Aptos;
 	mso-ascii-theme-font:minor-latin;
@@ -1532,11 +1563,9 @@ span.SpellE
 	mso-hansi-theme-font:minor-latin;
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
+	mso-font-kerning:0pt;
+	mso-ligatures:none;
 	mso-fareast-language:EN-US;}
-.MsoPapDefault
-	{mso-style-type:export-only;
-	margin-bottom:8.0pt;
-	line-height:107%;}
 @page WordSection1
 	{size:595.3pt 841.9pt;
 	margin:70.85pt 85.05pt 70.85pt 85.05pt;
@@ -1545,78 +1574,6 @@ span.SpellE
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
- /* List Definitions */
- @list l0
-	{mso-list-id:800345258;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-1113416808 1477050369 1477050371 1477050373 1477050369 1477050371 1477050373 1477050369 1477050371 1477050373;}
-@list l0:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:\F0B7;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:\F0A7;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-@list l0:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:\F0B7;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:\F0A7;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-@list l0:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:\F0B7;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:\F0A7;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-ol
-	{margin-bottom:0in;}
-ul
-	{margin-bottom:0in;}
 -->
 
 <!--[if gte mso 10]>
@@ -1630,11 +1587,7 @@ ul
 	mso-style-priority:99;
 	mso-style-parent:"";
 	mso-padding-alt:0in 5.4pt 0in 5.4pt;
-	mso-para-margin-top:0in;
-	mso-para-margin-right:0in;
-	mso-para-margin-bottom:8.0pt;
-	mso-para-margin-left:0in;
-	line-height:107%;
+	mso-para-margin:0in;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
 	font-family:"Aptos",sans-serif;
@@ -1642,8 +1595,6 @@ ul
 	mso-ascii-theme-font:minor-latin;
 	mso-hansi-font-family:Aptos;
 	mso-hansi-theme-font:minor-latin;
-	mso-font-kerning:1.0pt;
-	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
 
 <![endif]--><!--[if gte mso 9]><xml>
@@ -1679,9 +1630,10 @@ ul
   <td width=293 valign=top style='width:220.1pt;padding:0in 0in 0in 0in;
   height:134.25pt'>
   <p class=MsoNormal style='mso-margin-top-alt:auto;margin-bottom:12.0pt;
-  line-height:normal'><span style='font-size:12.0pt;font-family:"Calibri",sans-serif;
-  mso-fareast-font-family:"Times New Roman";mso-font-kerning:0pt;mso-ligatures:
-  none;mso-fareast-language:#580A'>Target <span class=SpellE>Group</span>:<o:p></o:p></span></p>
+  line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
+  "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
+  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Target
+  Group:<o:p></o:p></span></p>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   lang=EN-US style='font-size:12.0pt;font-family:"Calibri",sans-serif;
   mso-fareast-font-family:"Times New Roman";mso-font-kerning:0pt;mso-ligatures:
@@ -1690,7 +1642,7 @@ ul
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   lang=EN-US style='font-size:12.0pt;font-family:"Calibri",sans-serif;
   mso-fareast-font-family:"Times New Roman";mso-font-kerning:0pt;mso-ligatures:
-  none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Students<o:p></o:p></span></p>
+  none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Student<o:p></o:p></span></p>
   <p class=MsoNormal style='margin-bottom:12.0pt;line-height:normal'><span
   lang=EN-US style='font-size:12.0pt;font-family:"Calibri",sans-serif;
   mso-fareast-font-family:"Times New Roman";mso-font-kerning:0pt;mso-ligatures:
@@ -1712,19 +1664,30 @@ ul
   <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
   line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
   "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
-  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Offer
-  another payment alternative that is aligned with global trends in the use of
-  money.<o:p></o:p></span></p>
+  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Interface
+  for configuring rates by vehicle type.<o:p></o:p></span></p>
+  <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+  line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
+  "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
+  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Manage
+  the information collected from the system.<o:p></o:p></span></p>
+  <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+  line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
+  "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
+  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Recharge
+  Student/employee card <o:p></o:p></span></p>
+  <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+  line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
+  "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
+  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Buy
+  parking ticket<o:p></o:p></span></p>
   </td>
   <td width=293 valign=top style='width:220.1pt;padding:0in 0in 0in 0in;
   height:134.25pt'>
   <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-  line-height:normal'><span class=SpellE><span style='font-size:12.0pt;
-  font-family:"Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";
-  mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:#580A'>Product</span></span><span
-  style='font-size:12.0pt;font-family:"Calibri",sans-serif;mso-fareast-font-family:
-  "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-  #580A'>:<o:p></o:p></span></p>
+  line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
+  "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
+  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Product:<o:p></o:p></span></p>
   <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
   line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
   "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
@@ -1739,24 +1702,25 @@ ul
   line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
   "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
   0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Pay
-  parking.<o:p></o:p></span></p>
+  parking and generate barcode.<o:p></o:p></span></p>
   <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
   line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
   "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
-  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Generate
-  barcode</span><span style='font-size:12.0pt;font-family:"Calibri",sans-serif;
+  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Student/employee
+  card recharge</span><span style='font-size:12.0pt;font-family:"Calibri",sans-serif;
   mso-fareast-font-family:"Times New Roman";mso-font-kerning:0pt;mso-ligatures:
   none;mso-fareast-language:#580A'><o:p></o:p></span></p>
   </td>
   <td width=295 valign=top style='width:221.6pt;padding:0in 0in 0in 0in;
   height:134.25pt'>
   <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-  line-height:normal'><span class=SpellE><span style='font-size:12.0pt;
+  line-height:normal'><span class=SpellE><span lang=EN-US style='font-size:
+  12.0pt;font-family:"Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";
+  mso-font-kerning:0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:
+  #580A'>Bussines</span></span><span lang=EN-US style='font-size:12.0pt;
   font-family:"Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";
-  mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:#580A'>Bussines</span></span><span
-  style='font-size:12.0pt;font-family:"Calibri",sans-serif;mso-fareast-font-family:
-  "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-  #580A'> <span class=SpellE>Goal</span>:<o:p></o:p></span></p>
+  mso-font-kerning:0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:
+  #580A'> Goal:<o:p></o:p></span></p>
   <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
   line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
   "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
