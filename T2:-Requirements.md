@@ -1,1 +1,1 @@
-If the logged in user is an administrator then the  system SHOULD
+If the logged-in user is an administrator then the system SHOULD load the system options: Parameterize, Reports, Recharge student/employee card, Generate ticket.
