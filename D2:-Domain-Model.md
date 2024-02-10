@@ -1,0 +1,1 @@
+![Domain model](https://eafit-my.sharepoint.com/:i:/g/personal/oquicen2_eafit_edu_co/EVf_CmIoAJ5BmzQabLP9rlkB07DgSl6MTZO7Qjcn9frGUA?e=WzjBFV)
