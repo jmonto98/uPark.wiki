@@ -1,1 +1,1 @@
-![](https://eafit-my.sharepoint.com/:i:/r/personal/oquicen2_eafit_edu_co/Documents/Archivos%20de%20chat%20de%20Microsoft%20Teams/domain_model.png?csf=1&web=1&e=yIhtPA)
+![Domain model](https://eafit-my.sharepoint.com/:i:/g/personal/oquicen2_eafit_edu_co/EUUxi5ZoxgxOrgfPSTXEr7cBB1ruXzsaG0XPGNyII-kdYw?e=YUn9rZ)
