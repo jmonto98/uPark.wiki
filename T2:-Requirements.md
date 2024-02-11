@@ -153,6 +153,25 @@ EN-US'>IF</span></b><span lang=EN-US style='mso-ansi-language:EN-US'> the user
 enters the correct credentials during login, <b>THEN</b> THE system <b>SHALL</b>
 display the options allowed by the assigned profile.<o:p></o:p></span></p>
 
+<p></p>
+<p class=MsoNormal><b><span style='font-family:"Segoe UI",sans-serif;
+color:#1F2328;background:white'>--OTHERS</span></b></p>
+
+<p class=MsoNormal><b>THE</b> system <b>MUST</b> complete the user
+authentication within 5 seconds under normal load conditions.</p>
+
+<p class=MsoNormal><b>BEFORE</b> generating a ticket, the system <b>MUST</b>
+inform that the ticket is only valid for the current day.</p>
+
+<p class=MsoNormal><b>AFTER</b> recharging the card, the system <b>MUST</b>
+show the current balance to the user.</p>
+
+<p class=MsoNormal><b>THE</b> reporting system <b>COULD</b> allow the download
+of reports in .xlsx format.</p>
+
+<p class=MsoNormal><b>THE</b> system <b>COULD</b> send the image of the barcode
+to the user's e-mail address.</p>
+
 <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto'><span
 lang=EN-US style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
 
