@@ -1710,6 +1710,12 @@ div.WordSection1
   card recharge</span><span style='font-size:12.0pt;font-family:"Calibri",sans-serif;
   mso-fareast-font-family:"Times New Roman";mso-font-kerning:0pt;mso-ligatures:
   none;mso-fareast-language:#580A'><o:p></o:p></span></p>
+  <p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
+  line-height:normal'><span lang=EN-US style='font-size:12.0pt;font-family:
+  "Calibri",sans-serif;mso-fareast-font-family:"Times New Roman";mso-font-kerning:
+  0pt;mso-ligatures:none;mso-ansi-language:EN-US;mso-fareast-language:#580A'>Develop models that help us to improve parking operation and speed up payment.</span><span style='font-size:12.0pt;font-family:"Calibri",sans-serif;
+  mso-fareast-font-family:"Times New Roman";mso-font-kerning:0pt;mso-ligatures:
+  none;mso-fareast-language:#580A'><o:p></o:p></span></p>
   </td>
   <td width=295 valign=top style='width:221.6pt;padding:0in 0in 0in 0in;
   height:134.25pt'>
