@@ -1,1 +1,1 @@
-Pendiente
+![High Level Design](https://github.com/jmonto98/uPark/blob/bbe485f1290c714a966b44267173183c26dc42fa/uPark/media/Project/HighLevelDesign.png)
