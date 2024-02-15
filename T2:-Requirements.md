@@ -13,18 +13,18 @@ under normal load conditions.</p>
 
 <p class=MsoListParagraph style='text-align:justify;text-indent:-18.0pt'>2.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><b>AFTER</b>
-a successful login, the system <b>SHOULD</b> display a welcome message.</p>
+a successful login, the system <b>SHOULD</b> display a welcome message. -/p>
 
 <p class=MsoListParagraph style='text-align:justify;text-indent:-18.0pt'>3.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><b>IF</b>
 the user enters the correct credentials during login, <b>THEN</b> <b>THE</b>
-system <b>SHALL</b> display the options allowed by the assigned profile.</p>
+system <b>SHALL</b> display the options allowed by the assigned profile. -</p>
 
 <p class=MsoListParagraph style='margin-top:12.0pt;margin-right:0cm;margin-bottom:
 0cm;margin-left:36.0pt;text-align:justify;text-indent:-18.0pt'>4.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><b>IF</b>
 the user enters incorrect credentials during login, <b>THEN</b> <b>THE</b>
-system <b>SHALL</b> display an authentication error message.</p>
+system <b>SHALL</b> display an authentication error message. -</p>
 
 <p class=MsoListParagraph style='margin-top:12.0pt;margin-right:0cm;margin-bottom:
 0cm;margin-left:36.0pt;text-align:justify;text-indent:-18.0pt'>5.<span
@@ -35,13 +35,13 @@ reporting system <b>COULD</b> allow the download of reports in .xlsx format.</p>
 text-indent:-18.0pt'>6.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span><b>AFTER</b> configuring a vehicle, <b>THE</b> configuration subsystem <b>SHOULD</b>
 <b>PROVIDE</b> the system administrator, <b>WITH THE ABILITY TO</b> view the
-product count for that the configured values.</p>
+product count for that the configured values.(Values)</p>
 
 <p class=MsoListParagraph style='margin-top:12.0pt;text-align:justify;
 text-indent:-18.0pt'>7.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span><b>AFTER</b> configuring a set rates <b>THE</b> configuration subsystem <b>SHOULD</b>
 <b>PROVIDE</b> the system administrator, <b>WITH THE ABILITY TO</b> view the
-product count for that the configured values.</p>
+product count for that the configured values. (Values)</p>
 
 <p class=MsoListParagraph style='margin-top:12.0pt;text-align:justify;
 text-indent:-18.0pt'>8.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
