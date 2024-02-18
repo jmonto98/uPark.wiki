@@ -4,146 +4,100 @@
 
 <div class=WordSection1>
 
-<p class=MsoListParagraphCxSpFirst style='margin-bottom:0cm;mso-add-space:auto;
-text-align:justify;text-indent:-18.0pt;mso-list:l0 level1 lfo3'><![if !supportLists]><span
-style='font-family:"Segoe UI",sans-serif;mso-fareast-font-family:"Segoe UI";
-color:#1F2328'><span style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><b><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'>IF</span></b><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'>&nbsp;the user enters the administrator
-credentials,&nbsp;<b>THEN</b>&nbsp;<b>THE</b>&nbsp;system&nbsp;<b>SHOULD</b>
-provide the user&nbsp;<b>WITH THE ABILITY TO&nbsp;</b>create a vehicle type (<span
-class=SpellE>idVehicle</span>, type, rate).<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR01</b>. IF the user enters
+the administrator credentials, THEN THE system SHOULD provide the user WITH THE
+ABILITY TO create a vehicle type (<span class=SpellE>idVehicle</span>, type,
+rate).<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='margin-bottom:0cm;mso-add-space:
-auto;text-align:justify;text-indent:-18.0pt;mso-list:l0 level1 lfo3'><![if !supportLists]><span
-style='font-family:"Segoe UI",sans-serif;mso-fareast-font-family:"Segoe UI";
-color:#1F2328'><span style='mso-list:Ignore'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><b><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'>AFTER</span></b><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'>&nbsp;creating a vehicle,&nbsp;<b>THE</b>&nbsp;system&nbsp;<b>SHOULD</b>&nbsp;<b>PROVIDE</b>&nbsp;the
-system administrator&nbsp;<b>WITH THE ABILITY TO</b>&nbsp;view the summary of
-the existing vehicles. (type, rate).<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR02</b>. AFTER creating a
+vehicle, THE system SHOULD PROVIDE the system administrator WITH THE ABILITY TO
+view the summary of the existing vehicles. (type, rate).<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>3.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>IF</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;the
-user enters the administrator credentials,&nbsp;<b>THEN</b>&nbsp;<b>THE</b>&nbsp;system&nbsp;<b>SHOULD</b>
-provide the user&nbsp;<b>WITH THE ABILITY TO&nbsp;</b>update rates.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR03</b>. IF the user enters
+the administrator credentials, THEN THE system SHOULD provide the user WITH THE
+ABILITY TO update rates.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>4.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>IF</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;the
-user enters the administrator credentials,&nbsp;<b>THEN</b>&nbsp;<b>THE</b>&nbsp;system&nbsp;<b>SHOULD</b>
-provide the user&nbsp;<b>WITH THE ABILITY TO&nbsp;</b>access <b>ALL THE</b>
-reports*.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR04</b>. IF the user enters
+the administrator credentials, THEN THE system SHOULD provide the user WITH THE
+ABILITY TO access ALL THE reports*.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>5.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>THE</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;reporting
-system&nbsp;<b>COULD</b>&nbsp;<b>PROVIDE</b> the system administrator <b>WITH
-THE ABILITY TO</b>&nbsp;download the reports in .xlsx format.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR05</b>. IF the user enters
+the administrator credentials, THEN THE system SHOULD provide the user WITH THE
+ABILITY TO reload the student/employee card.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>6.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>IF</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;the
-user enters the administrator credentials,&nbsp;<b>THEN</b>&nbsp;<b>THE</b>&nbsp;system&nbsp;<b>SHOULD</b>
-provide the user&nbsp;<b>WITH THE ABILITY TO&nbsp;</b>reload student/employee
-card.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR06</b>. IF the user enters
+the administrator credentials, THEN THE system SHOULD provide the user WITH THE
+ABILITY TO pay for parking and generate a barcode ticket.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>7.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>IF</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;the
-user enters the administrator credentials,&nbsp;<b>THEN</b>&nbsp;<b>THE</b>&nbsp;system&nbsp;<b>SHOULD</b>
-provide the user&nbsp;<b>WITH THE ABILITY TO&nbsp;</b>pay for parking and generate
-barcode ticket.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR07</b>. IF the user enters
+the student or employee credentials, THEN THE system SHOULD provide the user
+WITH THE ABILITY TO reload the student/employee card.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>8.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>IF</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;the
-user enters the student or employee credentials,&nbsp;<b>THEN</b>&nbsp;<b>THE</b>&nbsp;system&nbsp;<b>SHOULD</b>
-provide the user&nbsp;<b>WITH THE ABILITY TO&nbsp;</b>reload student/employee
-card.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR08</b>. IF the user enters
+the student or employee credentials, THEN THE system SHOULD provide the user
+WITH THE ABILITY TO pay for parking and generate a barcode ticket.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>9.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>IF</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;the
-user enters the student or employee credentials,&nbsp;<b>THEN</b>&nbsp;<b>THE</b>&nbsp;system&nbsp;<b>SHOULD</b>
-provide the user&nbsp;<b>WITH THE ABILITY TO&nbsp;</b>pay for parking and
-generate barcode ticket.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR09</b>. AFTER login as a
+visitor, THE system SHOULD provide the user WITH THE ABILITY TO pay for parking
+and generate a barcode ticket.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>10.<span
-style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>AFTER </span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>login
-as a visitor,<b> THE</b>&nbsp;system&nbsp;<b>SHOULD</b> provide the user&nbsp;<b>WITH
-THE ABILITY TO&nbsp;</b>pay for parking and generate barcode ticket.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR10</b>. IF the user enters
+student or employee credentials, THEN THE system SHOULD provide the user WITH
+THE ABILITY to view the current student/employee card balance.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>11.<span
-style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>BEFORE</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;paying
-for parking and generating barcode ticket, the system&nbsp;<b>MUST</b>&nbsp;inform
-you that the ticket is only valid for the current day.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR11</b>. IF the user enters
+the student or employee credentials, THEN THE system SHOULD provide the user
+WITH THE ABILITY to view the History of transactions made by the user.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>12.<span
-style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>THE</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;system&nbsp;<b>COULD</b>&nbsp;send
-the image of the barcode to the user's e-mail address.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>FR12</b>. IF the user enters
+his administrator credentials, THEN THE system SHOULD PROVIDE THE USER WITH THE
+POSSIBILITY TO <span class=GramE>GENERATE,</span> flat file of the transactions
+for the accounting system.<o:p></o:p></p>
 
-<p class=MsoListParagraphCxSpLast style='text-align:justify;text-indent:-18.0pt;
-mso-list:l0 level1 lfo3'><![if !supportLists]><span style='font-family:"Segoe UI",sans-serif;
-mso-fareast-font-family:"Segoe UI";color:#1F2328'><span style='mso-list:Ignore'>13.<span
-style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><![endif]><b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>AFTER</span></b><span
-style='font-family:"Segoe UI",sans-serif;color:#1F2328;background:white'>&nbsp;recharging
-the card, the system&nbsp;<b>MUST</b>&nbsp;show the current balance to the
-user.<o:p></o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><span
+style='mso-spacerun:yes'> </span><o:p></o:p></p>
 
-<p class=MsoNormal style='text-align:justify'><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'><o:p>&nbsp;</o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>PR01</b>. THE reporting system
+COULD PROVIDE the system administrator WITH THE ABILITY TO download the reports
+in .xlsx format.<o:p></o:p></p>
 
-<p class=MsoNormal style='text-align:justify'><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'><o:p>&nbsp;</o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>PR02</b>. BEFORE paying for
+parking and generating a barcode ticket, the system MUST inform you that the
+ticket is only valid for the current day.<o:p></o:p></p>
 
-<p class=MsoNormal style='text-align:justify'><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'><o:p>&nbsp;</o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>PR03</b>. THE system COULD
+send the image of the barcode to the user's e-mail address.<o:p></o:p></p>
 
-<p class=MsoNormal style='text-align:justify'><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'><o:p>&nbsp;</o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>PR04</b>. AFTER recharging the
+card, the system MUST show the current balance to the user.<o:p></o:p></p>
 
-<p class=MsoNormal style='text-align:justify'><span style='font-family:"Segoe UI",sans-serif;
-color:#1F2328;background:white'><o:p>&nbsp;</o:p></span></p>
+<p class=MsoNormal style='text-align:justify'><b>PR05</b>. THE system SHOULD BE
+ABLE TO GENERATE reports on usage patterns, revenue generated, and revenue
+generated.<o:p></o:p></p>
 
-<p class=MsoNormal style='text-align:justify'><o:p>&nbsp;</o:p></p>
+<p class=MsoNormal style='text-align:justify'><b>PR06</b>. The system SHOULD be
+able to notify the user when the balance is less than the minimum amount
+allowed to make the parking payment.<o:p></o:p></p>
+
+<p class=MsoNormal style='text-align:justify'><span
+style='mso-spacerun:yes'> </span><o:p></o:p></p>
+
+<p class=MsoNormal style='text-align:justify'><b>UR01</b>. The user SHOULD be
+able to easily navigate the system to find the information they need and make
+payment quickly and efficiently.<o:p></o:p></p>
+
+<p class=MsoNormal style='text-align:justify'><b>UR02</b>. The system SHOULD
+have clear and easy to understand instructions when making the payment.<o:p></o:p></p>
+
+<p class=MsoNormal style='text-align:justify'><b>UR03</b>. The system SHOULD be
+compatible with mobile devices.<o:p></o:p></p>
+
+<p class=MsoNormal style='text-align:justify'><b>UR04</b>. The system SHOULD be
+secure and protect users' personal and financial information.<o:p></o:p></p>
+
+<p class=MsoNormal style='text-align:justify'><b>UR05</b>. The system SHOULD
+provide confirmation messages after the transaction is completed, regardless of
+whether it is successful or unsuccessful.</p>
 
 </div>
 
