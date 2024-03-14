@@ -1,13 +1,17 @@
-<head>
+</head>
+
+<body lang=EN-US style='tab-interval:36.0pt;word-wrap:break-word'>
+
 <div class=WordSection1>
 
 <p class=MsoNormal style='text-align:justify'><b>FR01</b>. IF the user enters
 the administrator credentials, THEN THE system SHOULD provide the user WITH THE
-ABILITY TO create a vehicle type (idVehicle, type, rate).</p>
+ABILITY TO create a vehicle type (<span class=SpellE>idVehicle</span>, type,
+rate).</p>
 
-<p class=MsoNormal style='text-align:justify'><b>FR02</b>. AFTER creating a
-vehicle, THE system SHOULD PROVIDE the system administrator WITH THE ABILITY TO
-view the summary of the existing vehicles. (type, rate).</p>
+<p class=MsoNormal style='text-align:justify'><b>FR02</b>. AFTER creating a vehicle,
+THE system SHOULD PROVIDE the system administrator WITH THE ABILITY TO view the
+summary of the existing vehicles. (type, rate).</p>
 
 <p class=MsoNormal style='text-align:justify'><b>FR03</b>. IF the user enters
 the administrator credentials, THEN THE system SHOULD provide the user WITH THE
@@ -56,6 +60,23 @@ the option to recharge the card, THE system SHOULD ask for authentication.</p>
 <p class=MsoNormal style='text-align:justify'><b>FR14</b>. THE system COULD
 PROVIDE the user WITH THE ABILITY TO download the image of the barcode.</p>
 
+<p class=MsoNormal style='text-align:justify'><b>FR15</b>. IF the user enters
+the administrator credentials, THEN THE system SHOULD provide the user WITH THE
+ABILITY TO create a user (<span class=SpellE>idPerson</span>, <span
+class=SpellE>firstName</span>, <span class=SpellE>lastName</span>, phone, mail,
+<span class=SpellE>dateOfBirth</span>, <span class=SpellE>personType</span>, password).</p>
+
+<p class=MsoNormal style='text-align:justify'><b>*FR16</b>. AS SOON AS a user
+is created THE SYSTEM SHOULD encrypt the password.</p>
+
+<p class=MsoNormal style='text-align:justify'><b>*FR17</b>. THE system COULD
+PROVIDE the administrator WITH THE ABILITY TO assign a new card.</p>
+
+<p class=MsoNormal style='text-align:justify'><b>*FR18</b>. THE system COULD
+PROVIDE the administrator WITH THE ABILITY TO move the balance to a new card.<o:p></o:p></p>
+
+<p class=MsoNormal style='text-align:justify'><o:p>&nbsp;</o:p></p>
+
 <p class=MsoNormal style='text-align:justify'><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal style='text-align:justify'><b>PR01</b>. THE reporting system
@@ -66,8 +87,8 @@ in .xlsx format.</p>
 parking and generating a barcode ticket, the system MUST inform you that the
 ticket is only valid for the current day.</p>
 
-<p class=MsoNormal style='text-align:justify'><b>PR03</b>. THE system COULD
-send the image of the barcode to the user's e-mail address.</p>
+<p class=MsoNormal style='text-align:justify'><b><u>PR03</u></b><u>. THE system
+COULD send the image of the barcode to the user's e-mail address.<o:p></o:p></u></p>
 
 <p class=MsoNormal style='text-align:justify'><b>PR04</b>. AFTER recharging the
 card, the system MUST show the current balance to the user.</p>
@@ -104,9 +125,9 @@ compatible with mobile devices.</p>
 <p class=MsoNormal style='text-align:justify'><b>UR04</b>. The system SHOULD be
 secure and protect users' personal and financial information.</p>
 
-<p class=MsoNormal style='text-align:justify'><b>UR05</b>. The system SHOULD provide
-confirmation messages after the transaction is completed, regardless of whether
-it is successful or unsuccessful.</p>
+<p class=MsoNormal style='text-align:justify'><b>UR05</b>. The system SHOULD
+provide confirmation messages after the transaction is completed, regardless of
+whether it is successful or unsuccessful.</p>
 
 </div>
 
