@@ -7,4 +7,4 @@
 <br>
 
 # 1.3. Data Model
-![](uPark/media/Project/Data_diagram.png)
+![](https://github.com/jmonto98/uPark/blob/35dc6ae96394971dfb748784e9a38eea931338ed/uPark/media/Project/Data_diagram.png)
