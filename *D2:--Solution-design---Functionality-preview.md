@@ -8,3 +8,7 @@
 
 # 1.3. Data Model
 ![](https://github.com/jmonto98/uPark/blob/35dc6ae96394971dfb748784e9a38eea931338ed/uPark/media/Project/Data_diagram.png)
+
+# 2. Mockups*
+
+# 4. Video*
