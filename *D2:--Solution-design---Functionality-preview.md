@@ -10,5 +10,6 @@
 ![](https://github.com/jmonto98/uPark/blob/35dc6ae96394971dfb748784e9a38eea931338ed/uPark/media/Project/Data_diagram.png)
 
 # 2. Mockups*
+[Mockup](https://github.com/jmonto98/uPark/blob/1917151f26d05ce2ad236303e9ce51ced35e86de/uPark/media/Project/Prueba%20Mockup%20uPark%5B1%5D.pdf)
 
 # 4. Video*
