@@ -12,4 +12,5 @@
 # 2. Mockups
 [Mockup](https://github.com/jmonto98/uPark/blob/cc461e17738938866a2b4abff61b3f76bc803a71/uPark/media/Project/Mockup%20uPark.pdf)
 
-# 4. Video*
+# 4. Video
+[Video](https://eafit-my.sharepoint.com/:v:/g/personal/oquicen2_eafit_edu_co/EV3gkIQMzxlMryaM2fAUSZgBPsyI5KbpOodE94Gf5UjBAQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=LNkUDQ)
