@@ -12,10 +12,13 @@
 # 2. Mockups
 [Mockup](https://github.com/jmonto98/uPark/blob/cc461e17738938866a2b4abff61b3f76bc803a71/uPark/media/Project/Mockup%20uPark.pdf)
 
+# 3. Repository 
+[Repository](https://github.com/jmonto98/uPark)
+
 # 4. Video
 [Video](https://eafit-my.sharepoint.com/:v:/g/personal/oquicen2_eafit_edu_co/EV3gkIQMzxlMryaM2fAUSZgBPsyI5KbpOodE94Gf5UjBAQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=LNkUDQ)
 
 # 5. Project management 
 **What should we continue to do (best practices)?:** _Effective communication within the team and asking for help when needed._<br>
 **What should we start doing (process improvements):** _Improve programming practices, read more about using GitHub._ <br>
-**What should we stop doing (process problems and bottlenecks): _Procrastinate_<br>
+**What should we stop doing (process problems and bottlenecks):** _Procrastinate_<br>
