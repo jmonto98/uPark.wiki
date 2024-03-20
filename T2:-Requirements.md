@@ -66,13 +66,13 @@ ABILITY TO create a user (<span class=SpellE>idPerson</span>, <span
 class=SpellE>firstName</span>, <span class=SpellE>lastName</span>, phone, mail,
 <span class=SpellE>dateOfBirth</span>, <span class=SpellE>personType</span>, password).</p>
 
-<p class=MsoNormal style='text-align:justify'><b>*FR16</b>. AS SOON AS a user
+<p class=MsoNormal style='text-align:justify'><b>FR16</b>. AS SOON AS a user
 is created THE SYSTEM SHOULD encrypt the password.</p>
 
-<p class=MsoNormal style='text-align:justify'><b>*FR17</b>. THE system COULD
+<p class=MsoNormal style='text-align:justify'><b>FR17</b>. THE system COULD
 PROVIDE the administrator WITH THE ABILITY TO assign a new card.</p>
 
-<p class=MsoNormal style='text-align:justify'><b>*FR18</b>. THE system COULD
+<p class=MsoNormal style='text-align:justify'><b>FR18</b>. THE system COULD
 PROVIDE the administrator WITH THE ABILITY TO move the balance to a new card.<o:p></o:p></p>
 
 <p class=MsoNormal style='text-align:justify'><o:p>&nbsp;</o:p></p>
