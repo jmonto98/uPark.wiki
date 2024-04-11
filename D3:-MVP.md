@@ -23,7 +23,7 @@ Facilitate and expedite the exit of vehicles in parking lots through an innovati
 To be the leading virtual payment collection platform for parking lots nationwide, recognized for our excellence in technology, customer service and contribution to sustainable urban mobility.<br>
 
 # 1.7. Stake holders <br>
-##Employees
-##Students
-##Visitors
+ ## Employees
+ ## Students
+ ## Visitors
 <br>
