@@ -2,6 +2,9 @@
 
 https://coolors.co/palette/dcdcdd-c5c3c6-46494c-4c5c68-1985a1
 <br>
+![Palette of colors](https://github.com/jmonto98/uPark/blob/cd6702a8b3548c5add1a208920c359ad93e6d3e1/uPark/media/Project/color_palette.png)
+
+<br>
 
 # 1.2. Font <br>
 
