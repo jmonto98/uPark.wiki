@@ -1,4 +1,4 @@
-# 1. Paleta de colores <br>
+# 1. Palette of colors <br>
 
 https://coolors.co/palette/dcdcdd-c5c3c6-46494c-4c5c68-1985a1
 <br><br>
@@ -19,14 +19,14 @@ uPark, easy pay.
 
 <br>
 
-# 1.5. Mision <br>
+# 1.5. Mission <br>
 Facilitate and expedite the exit of vehicles in parking lots through an innovative online payment solution, guaranteeing security, convenience and efficiency for our commercial partners and their customers.<br>
 
 # 1.6. Vision <br>
 To be the leading virtual payment collection platform for parking lots nationwide, recognized for our excellence in technology, customer service and contribution to sustainable urban mobility.<br>
 
-# 1.7. Stake holders <br>
- ## Employees
- ## Students
- ## Visitors
+# 1.7. Stakeholders <br>
+> Employees
+> Students
+> Visitors
 <br>
