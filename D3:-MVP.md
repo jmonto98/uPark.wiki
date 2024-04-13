@@ -1,6 +1,7 @@
-# 1.1 Data Model <br>
+## Architecture & Data
+# 1.1 Deployment Diagram <br>
 
-# 1.2 Data Model <br>
+# 1.2 Component Diagram  <br>
 
 # 1.3 Data Model <br>
 ![Data Model](https://app.genmymodel.com/api/projects/_wZcucPnIEe6Ymv3tLTnf8Q/diagrams/_wZcucvnIEe6Ymv3tLTnf8Q/svg)
