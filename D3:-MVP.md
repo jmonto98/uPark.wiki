@@ -1,13 +1,15 @@
-## Architecture & Data
-# 1.1 Deployment Diagram <br>
+# Architecture & Data
+## 1.1 Deployment Diagram <br>
 
-# 1.2 Component Diagram  <br>
+## 1.2 Component Diagram  <br>
 
-# 1.3 Data Model <br>
+## 1.3 Data Model <br>
 ![Data Model](https://app.genmymodel.com/api/projects/_wZcucPnIEe6Ymv3tLTnf8Q/diagrams/_wZcucvnIEe6Ymv3tLTnf8Q/svg)
 <br>
 
-# 2. Palette of colors <br>
+# 2. Corporate Image
+
+## 2.1 Palette of colors <br>
 
 > https://coolors.co/palette/dcdcdd-c5c3c6-46494c-4c5c68-1985a1
 
@@ -17,31 +19,31 @@
 
 <br>
 
-# 1.2. Font <br>
+# 2.2 Font <br>
 
 > https://fonts.google.com/specimen/Rajdhani?preview.text=uPark
 
 <br>
 
-# 1.3. Slogan <br>
+# 2.3 Slogan <br>
 
 > uPark, easy pay.
 
 <br>
 
-# 1.4. Logo <br>
+# 2.4 Logo <br>
 
 <br>
 
-# 1.5. Mission <br>
+# 2.5 Mission <br>
 
 > Facilitate and expedite the exit of vehicles in parking lots through an innovative online payment solution, guaranteeing security, convenience and efficiency for our commercial partners and their customers.<br>
 
-# 1.6. Vision <br>
+# 2.6 Vision <br>
 
 > To be the leading virtual payment collection platform for parking lots nationwide, recognized for our excellence in technology, customer service and contribution to sustainable urban mobility.<br>
 
-# 1.7. Stakeholders <br>
+# 2.7 Stakeholders <br>
 
 > Employees <br>
 > Students <br>
