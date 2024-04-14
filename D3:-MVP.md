@@ -1,7 +1,7 @@
 # Architecture & Data
 ## 1.1 Deployment Diagram <br>
 ![Deployment Diagram](https://app.genmymodel.com/api/projects/_TXbDgPnlEe6Ymv3tLTnf8Q/diagrams/_TXbDg_nlEe6Ymv3tLTnf8Q/svg) <br>
-> [Documentation](https://app.genmymodel.com/api/dictionary/projects/_TXbDgPnlEe6Ymv3tLTnf8Q)
+> [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_TXbDgPnlEe6Ymv3tLTnf8Q)
 
 ## 1.2 Component Diagram  <br>
 
