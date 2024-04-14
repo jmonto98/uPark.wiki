@@ -21,33 +21,34 @@
 
 <br>
 
-# 2.2 Font <br>
+## 2.2 Font <br>
 
 > https://fonts.google.com/specimen/Rajdhani?preview.text=uPark
 
 <br>
 
-# 2.3 Slogan <br>
+## 2.3 Slogan <br>
 
 > uPark, easy pay.
 
 <br>
 
-# 2.4 Logo <br>
+## 2.4 Logo <br>
 
 <br>
 
-# 2.5 Mission <br>
+## 2.5 Mission <br>
 
 > Facilitate and expedite the exit of vehicles in parking lots through an innovative online payment solution, guaranteeing security, convenience and efficiency for our commercial partners and their customers.<br>
 
-# 2.6 Vision <br>
+## 2.6 Vision <br>
 
 > To be the leading virtual payment collection platform for parking lots nationwide, recognized for our excellence in technology, customer service and contribution to sustainable urban mobility.<br>
 
-# 2.7 Stakeholders <br>
+## 2.7 Stakeholders <br>
 
 > Employees <br>
 > Students <br>
 > Visitors <br>
 <br>
+
