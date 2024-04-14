@@ -8,7 +8,7 @@
 ## 1.3 Data Model <br>
 ![Data Model](https://app.genmymodel.com/api/projects/_wZcucPnIEe6Ymv3tLTnf8Q/diagrams/_wZcucvnIEe6Ymv3tLTnf8Q/svg)
 <br>
-> [Data Dictionary](https://app.genmymodel.com/api/dictionary/projects/_wZcucPnIEe6Ymv3tLTnf8Q/_wZcucPnIEe6Ymv3tLTnf8Q)
+> [[View Documentation](https://app.genmymodel.com/api/dictionary/projects/_wZcucPnIEe6Ymv3tLTnf8Q/_wZcucPnIEe6Ymv3tLTnf8Q)
 # 2. Corporate Image
 
 ## 2.1 Palette of colors <br>
