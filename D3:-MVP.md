@@ -27,7 +27,8 @@
 
 ## 2.2 Font <br>
 
-> https://fonts.google.com/specimen/Rajdhani?preview.text=uPark
+![Rajdhani Font](https://github.com/jmonto98/uPark/blob/main/uPark/media/Project/Font_Rajdhani.png)
+> [View Rajdhani Font](https://fonts.google.com/specimen/Rajdhani)
 
 <br>
 
