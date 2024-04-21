@@ -1,6 +1,11 @@
 # 1. Architecture & Data *Pendiente documentar cambios
 ## 1.1 Deployment Diagram <br>
-![Deployment Diagram](https://app.genmymodel.com/api/projects/_TXbDgPnlEe6Ymv3tLTnf8Q/diagrams/_TXbDg_nlEe6Ymv3tLTnf8Q/svg) <br>
+![Deployment Diagram](https://app.genmymodel.com/api/projects/_TXbDgPnlEe6Ymv3tLTnf8Q/diagrams/_TXbDg_nlEe6Ymv3tLTnf8Q/svg)
+<br>
+> **What is new on this model?**
+>> * iOS and Mac OS Execution Environments where added.<br>
+>> * The components for the uPark application have been correctly defined. (accounts, uparkapp and pays)
+>
 > [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_TXbDgPnlEe6Ymv3tLTnf8Q)
 
 ## 1.2 Component Diagram  <br>
