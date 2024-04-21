@@ -9,7 +9,13 @@
 > [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_TXbDgPnlEe6Ymv3tLTnf8Q)
 
 ## 1.2 Component Diagram  <br>
-
+![Component Diagram](https://app.genmymodel.com/api/projects/_b1nH0P93Ee6Ymv3tLTnf8Q/diagrams/_b1nH0_93Ee6Ymv3tLTnf8Q/svg)
+<br>
+> **What is new on this model?**
+>>
+>>
+>
+> [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_b1nH0P93Ee6Ymv3tLTnf8Q)
 ## 1.3 Data Model <br>
 ![Data Model](https://app.genmymodel.com/api/projects/_wZcucPnIEe6Ymv3tLTnf8Q/diagrams/_wZcucvnIEe6Ymv3tLTnf8Q/svg)
 <br>
