@@ -9,9 +9,10 @@
 ![Data Model](https://app.genmymodel.com/api/projects/_wZcucPnIEe6Ymv3tLTnf8Q/diagrams/_wZcucvnIEe6Ymv3tLTnf8Q/svg)
 <br>
 > **What is new on this model?**
->> * The field documentId in the Person model was added in order to generate the accounting flat files.
-<br>
+>> * The field documentId in the Person model was added in order to generate the accounting flat files.<br>
+
 > [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_wZcucPnIEe6Ymv3tLTnf8Q/_wZcucPnIEe6Ymv3tLTnf8Q)
+
 # 2. Corporate Image *Falta definir logo
 
 ## 2.1 Palette of colors <br>
