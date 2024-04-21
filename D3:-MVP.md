@@ -26,6 +26,7 @@
 <br>
 > [View Pallete](https://coolors.co/palette/dcdcdd-c5c3c6-46494c-4c5c68-1985a1)
 <br>
+
 ## 2.2 Font <br>
 
 > https://fonts.google.com/specimen/Rajdhani?preview.text=uPark
