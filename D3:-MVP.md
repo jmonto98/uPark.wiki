@@ -44,7 +44,7 @@
 
 <br>
 
-## 2.4 Logo <br>
+## 2.4 Logo* <br>
 
 <br>
 
@@ -63,6 +63,9 @@
 > Visitors <br>
 <br>
 
-## 4 Video<br>
+## 3 Video*<br>
 
-## 5.3 Retrospective<br>
+## 4 Retrospective*<br>
+[Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to do (best practices)? <br>
+What should we start doing (process improvements)? <br>
+What should we stop doing (process problems and bottlenecks)?].<br>
