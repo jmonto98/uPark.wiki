@@ -68,10 +68,10 @@
 
 ## 4 Retrospective
 **What should we continue to do (best practices)?**
->> _Effective communication within the team and asking for help when needed._ <br>
+> _Effective communication within the team and asking for help when needed._
 
 **What should we start doing (process improvements)?** 
->> _Improve the structure and documentation of the code to make it more supportable_ <br>
+> _Improve the structure and documentation of the code to make it more supportable_
 
 **What should we stop doing (process problems and bottlenecks)?**
 > _Delayed decision making. We must be more efficient in this area._
