@@ -1,4 +1,4 @@
-# 1. Architecture & Data *Pendiente documentar cambios
+# 1. Architecture & Data
 ## 1.1 Deployment Diagram <br>
 ![Deployment Diagram](https://app.genmymodel.com/api/projects/_TXbDgPnlEe6Ymv3tLTnf8Q/diagrams/_TXbDg_nlEe6Ymv3tLTnf8Q/svg)
 <br>
