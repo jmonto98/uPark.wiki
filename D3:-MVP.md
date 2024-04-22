@@ -63,10 +63,10 @@
 > Visitors <br>
 <br>
 
-## 3 Video<br>
+# 3 Video<br>
 > [View Video](https://eafit-my.sharepoint.com/:v:/r/personal/dposad21_eafit_edu_co/Documents/Grabaciones/Call%20with%20Proyecto%20Integrador%201-20240421_164726-Meeting%20Recording.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tF00kG)
 
-## 4 Retrospective
+# 4 Retrospective
 **What should we continue to do (best practices)?**
 > _Effective communication within the team and asking for help when needed._
 
