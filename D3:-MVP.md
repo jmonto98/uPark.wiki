@@ -4,6 +4,8 @@
 <br>
 > **What is new on this model?**
 >> * iOS and Mac OS Execution Environments where added.<br>
+>> * The browsers for every environmet in mobile and desktop nodes.
+>> * The OS Linux Execution Environments to deploy the application.
 >> * The components for the uPark application have been correctly defined. (accounts, uparkapp and pays)
 >
 > [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_TXbDgPnlEe6Ymv3tLTnf8Q)
