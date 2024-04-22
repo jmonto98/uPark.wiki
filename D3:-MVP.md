@@ -24,8 +24,9 @@
 >
 > [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_wZcucPnIEe6Ymv3tLTnf8Q/_wZcucPnIEe6Ymv3tLTnf8Q)
 
-# 2. Corporate Image *Falta definir logo
-
+# 2. Corporate Image
+![uPark Logo](https://github.com/jmonto98/uPark/blob/main/uparkapp/static/images/logo.png)
+<br>
 ## 2.1 Palette of colors <br>
 
 ![Palette of colors](https://github.com/jmonto98/uPark/blob/cd6702a8b3548c5add1a208920c359ad93e6d3e1/uPark/media/Project/color_palette.png)
