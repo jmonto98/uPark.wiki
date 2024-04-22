@@ -67,9 +67,11 @@
 > [View Video](https://eafit-my.sharepoint.com/:v:/r/personal/dposad21_eafit_edu_co/Documents/Grabaciones/Call%20with%20Proyecto%20Integrador%201-20240421_164726-Meeting%20Recording.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tF00kG)
 
 ## 4 Retrospective
->**What should we continue to do (best practices)?**
+**What should we continue to do (best practices)?**
 >> _Effective communication within the team and asking for help when needed._ <br>
->**What should we start doing (process improvements)?** 
+
+**What should we start doing (process improvements)?** 
 >> _Improve the structure and documentation of the code to make it more supportable_ <br>
->**What should we stop doing (process problems and bottlenecks)?**
+
+**What should we stop doing (process problems and bottlenecks)?**
 > _Delayed decision making. We must be more efficient in this area._
