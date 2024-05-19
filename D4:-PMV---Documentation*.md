@@ -28,8 +28,12 @@
 ## 3.3 Data Model
 
 # 4. Usability analysis
-| Comment / Observation  | Possible improvement action        | Improvement implementation (Yes / No)   |
-|------------------------|------------------------------------|-----------------------------------------|
-| Row 1                  | Cell 2                             | Cell 3                                  |
+| **Comment / Observation** | **Possible improvement action** | **Improvement implementation**<br><br>**(Yes / No)** |
+| --- | --- | --- |
+| When the application is opened from the cell phone, the page should fit the screen. | Improve the design of the page in general | No  |
+| The selected font is not very legible | Change the selected font | No  |
+| It should not be necessary to use authentication to recharge the card. | Implement reloading with the user or Id card. | No  |
+| If the user has a problem, what do you do? | Implement a means of contacting application support via WhatsApp. | No  |
+| The indicators on the main screen are not clear. | Record a summary of what the indicators on the initial screen refer to. | No  |
 
 # 5. Future work
