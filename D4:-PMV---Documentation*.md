@@ -24,6 +24,15 @@
 
 # 3. System design
 ## 3.1 Deployment View
+![Deployment Diagram](https://app.genmymodel.com/api/projects/_TXbDgPnlEe6Ymv3tLTnf8Q/diagrams/_TXbDg_nlEe6Ymv3tLTnf8Q/svg)
+<br>
+> **What is new on this model?**
+>> * iOS and Mac OS Execution Environments where added.<br>
+>> * The browsers for every environmet in mobile and desktop nodes.
+>> * The OS Linux Execution Environments to deploy the application.
+>> * The components for the uPark application have been correctly defined. (accounts, uparkapp and pays)
+>
+> [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_TXbDgPnlEe6Ymv3tLTnf8Q)
 ## 3.2 Implementation View 
 ## 3.3 Data Model
 
