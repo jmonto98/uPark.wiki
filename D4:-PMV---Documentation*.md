@@ -1,8 +1,24 @@
 # 1. Project requirements
-
-| Requirement identifier | Requirement | Developed (Yes / No) |
-|------------------------|-------------|----------------------|
-| Row 1                  | Cell 2      | Cell 3               |
+| **Requirement  <br>identifier** | **Requirement** | **Developed (Yes / No)** |
+| --- | --- | --- |
+| **FR01.** | IF the user enters the administrator credentials, THEN THE system SHOULD provide the user WITH THE ABILITY TO create a vehicle type (idVehicle, type, rate). | Yes |
+| **FR02.** | AFTER creating a vehicle, THE system SHOULD PROVIDE the system administrator WITH THE ABILITY TO view the summary of the existing vehicles. (type, rate). | Yes |
+| **FR03.** | IF the user enters the administrator credentials, THEN THE system SHOULD provide the user WITH THE ABILITY TO update rates. | Yes |
+| **FR04.** | IF the user enters the administrator credentials, THEN THE system SHOULD provide the user WITH THE ABILITY TO access ALL THE reports\*. | Yes |
+| **FR05.** | IF the user enters the administrator credentials, THEN THE system SHOULD provide the user WITH THE ABILITY TO modify the balance of the student/employee card. | Yes |
+| **FR06.** | THE system SHOULD provide the user WITH THE ABILITY TO pay for parking and generate a barcode ticket. | Yes |
+| **~~FR07.~~** | IF the user enters the student or employee credentials, THEN THE system SHOULD provide the user WITH THE ABILITY TO reload the student/employee card. | No  |
+| **~~FR08.~~** | IF the user enters the student or employee credentials, THEN THE system SHOULD provide the user WITH THE ABILITY TO pay for parking and generate a barcode ticket. | No  |
+| **~~FR09.~~** | AFTER login as a visitor, THE system SHOULD provide the user WITH THE ABILITY TO pay for parking and generate a barcode ticket. | No  |
+| **FR10.** | IF the user enters student or employee credentials, THEN THE system SHOULD provide the user WITH THE ABILITY to view the current student/employee card balance. | Yes |
+| **FR11.** | IF the user enters the student or employee credentials, THEN THE system SHOULD provide the user WITH THE ABILITY to view the History of transactions made by the user. | Yes |
+| **FR12.** | IF the user enters his administrator credentials, THEN THE system SHOULD PROVIDE THE USER WITH THE POSSIBILITY TO GENERATE, flat file of the transactions for the accounting system. | Yes |
+| **FR13.** | IF the user chooses the option to recharge the card, THE system SHOULD ask for authentication. | Yes |
+| **FR14.** | THE system COULD PROVIDE the user WITH THE ABILITY TO download the image of the barcode. | Yes |
+| **FR15.** | IF the user enters the administrator credentials, THEN THE system SHOULD provide the user WITH THE ABILITY TO create a user (idPerson, firstName, lastName, phone, mail, dateOfBirth, personType, password). | Yes |
+| **FR16.** | AS SOON AS a user is created THE SYSTEM SHOULD encrypt the password. | Yes |
+| **FR17.** | THE system COULD PROVIDE the administrator WITH THE ABILITY TO assign a new card. | Yes |
+| **FR18.** | THE system COULD PROVIDE the administrator WITH THE ABILITY TO move the balance to a new card. | Yes |
 
 # 2. Infographic
 
