@@ -21,6 +21,7 @@
 | **FR18.** | THE system COULD PROVIDE the administrator WITH THE ABILITY TO move the balance to a new card. | Yes |
 
 # 2. Infographic
+![Infographic](uPark/media/Project/Infographic.png)
 
 # 3. System design
 ## 3.1 Deployment View
