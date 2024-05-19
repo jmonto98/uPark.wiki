@@ -53,6 +53,10 @@
 
 # 6. Video
 
+* [Video](https://eafit-my.sharepoint.com/personal/oquicen2_eafit_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Foquicen2%5Feafit%5Fedu%5Fco%2FDocuments%2FPower%20Platfom%2FPowerApps%2FCurso%20de%20power%20apps%2FGrabacionesPower%20apps%2FLlamada%20con%20Proyecto%20Integrador%201%2D20240519%5F145409%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E8ff5dc2f%2D0f74%2D42aa%2D9a32%2D7e9045c6313b)
+
+* [Users' Perceptions ](https://eafit-my.sharepoint.com/personal/oquicen2_eafit_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Foquicen2%5Feafit%5Fedu%5Fco%2FDocuments%2FArchivos%20de%20chat%20de%20Microsoft%20Teams%2FVideo%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E1879e472%2D8be5%2D43e5%2Dbf2e%2D0d77ea805d4c&ga=1)
+
 # 7. Retrospective
 **What should we continue to do (best practices)?**
 > _Effective communication within the team and asking for help when needed._
