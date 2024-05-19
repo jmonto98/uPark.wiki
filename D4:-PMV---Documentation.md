@@ -59,10 +59,10 @@
 
 # 7. Retrospective
 **What should we continue to do (best practices)?**
-> _Effective communication within the team and asking for help when needed._
+> _Think critically and put forward ideas, no matter how "crazy" they may be, to improve the system._
 
 **What should we start doing (process improvements)?** 
-> _Improve the structure and documentation of the code to make it more supportable_
+> _Perform more tests on the implemented modules._
 
 **What should we stop doing (process problems and bottlenecks)?**
-> _Delayed decision making. We must be more efficient in this area._
+> _Finish performing the assigned tasks and then start the others, sometimes it happened that we did not finish the tasks, and we were starting to do others._
