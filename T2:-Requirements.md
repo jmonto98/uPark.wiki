@@ -21,9 +21,9 @@ ABILITY TO update rates.</p>
 the administrator credentials, THEN THE system SHOULD provide the user WITH THE
 ABILITY TO access ALL THE reports*.</p>
 
-<p class=MsoNormal style='text-align:justify'><b><s>FR05.</s></b><s> <i>IF the
+<p class=MsoNormal style='text-align:justify'><b>FR05.</b><s> <i>IF the
 user enters the administrator credentials, THEN THE system SHOULD provide the
-user WITH THE ABILITY TO reload the student/employee card.</i><o:p></o:p></s></p>
+user WITH THE ABILITY TO modify the balance of the student/employee card.</i><o:p></o:p></s></p>
 
 <p class=MsoNormal style='text-align:justify'><b>FR06</b>. THE system SHOULD
 provide the user WITH THE ABILITY TO pay for parking and generate a barcode
