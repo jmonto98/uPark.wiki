@@ -37,3 +37,10 @@
 | The indicators on the main screen are not clear. | Record a summary of what the indicators on the initial screen refer to. | No  |
 
 # 5. Future work
+* Improve the design of the page in general.
+* Change the selected font.
+* Implement reloading with the user or ID card.
+* Implement a means of contacting application support via WhatsApp.
+* Record a summary of what the indicators on the initial screen refer to.
+* Implement flay pass technology.
+
