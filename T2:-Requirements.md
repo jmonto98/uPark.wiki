@@ -21,7 +21,7 @@ ABILITY TO update rates.</p>
 the administrator credentials, THEN THE system SHOULD provide the user WITH THE
 ABILITY TO access ALL THE reports*.</p>
 
-<p class=MsoNormal style='text-align:justify'><b>FR05.</b>IF the
+<p class=MsoNormal style='text-align:justify'><b>FR05.</b> IF the
 user enters the administrator credentials, THEN THE system SHOULD provide the
 user WITH THE ABILITY TO modify the balance of the student/employee card.</p>
 
