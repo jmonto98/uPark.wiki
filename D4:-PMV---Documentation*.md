@@ -34,7 +34,12 @@
 >
 > [View Documentation](https://app.genmymodel.com/api/dictionary/projects/_TXbDgPnlEe6Ymv3tLTnf8Q)
 ## 3.2 Implementation View 
+![Component Diagram](https://app.genmymodel.com/api/projects/_b1nH0P93Ee6Ymv3tLTnf8Q/diagrams/_b1nH0_93Ee6Ymv3tLTnf8Q/svg)
+<br>
+
 ## 3.3 Data Model
+![Data Model](https://app.genmymodel.com/api/projects/_wZcucPnIEe6Ymv3tLTnf8Q/diagrams/_wZcucvnIEe6Ymv3tLTnf8Q/svg)
+<br>
 
 # 4. Usability analysis
 | **Comment / Observation** | **Possible improvement action** | **Improvement implementation**<br><br>**(Yes / No)** |
